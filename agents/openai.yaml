@@ -1,0 +1,7 @@
+interface:
+  display_name: "Photo Silhouette Montage"
+  short_description: "Reusable premium photo-silhouette mask style"
+  default_prompt: "Use $photo-silhouette-montage to process these photos with the reusable butterfly, hummingbird, fish, deer-head, or jellyfish silhouette style."
+
+policy:
+  allow_implicit_invocation: true
